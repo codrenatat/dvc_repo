@@ -1,1 +1,5 @@
-data/
+data/**
+
+# allow DVC metadata and placeholder
+!data/**/*.dvc
+!data/.gitkeep
